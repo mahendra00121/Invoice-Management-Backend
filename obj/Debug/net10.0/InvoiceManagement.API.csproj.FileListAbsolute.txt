@@ -74,3 +74,4 @@ D:\Invoice management\backend\obj\Debug\net10.0\refint\InvoiceManagement.API.dll
 D:\Invoice management\backend\obj\Debug\net10.0\InvoiceManagement.API.pdb
 D:\Invoice management\backend\obj\Debug\net10.0\InvoiceManagement.API.genruntimeconfig.cache
 D:\Invoice management\backend\obj\Debug\net10.0\ref\InvoiceManagement.API.dll
+D:\Invoice management\backend\obj\Debug\net10.0\InvoiceManagement.API.sourcelink.json
